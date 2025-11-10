@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kingdom Clash</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game">
+        <!-- Заголовок -->
+        <h1>🏰 Kingdom Clash</h1>
+        
+        <!-- Ресурсы -->
+        <div class="resources">
+            <div>💰 Золото: <span id="gold">1000</span></div>
+            <div>🌾 Еда: <span id="food">500</span></div>
+            <div>🪵 Дерево: <span id="wood">300</span></div>
+            <div>🪨 Камень: <span id="stone">200</span></div>
+        </div>
+
+        <!-- Замок -->
+        <div class="castle">
+            <div class="castle-level">Уровень замка: <span id="level">1</span></div>
+            <button onclick="collectResources()">⚡ Собрать ресурсы</button>
+            <button onclick="upgradeCastle()">⬆️ Улучшить замок</button>
+        </div>
+
+        <!-- Армия -->
+        <div class="army">
+            <h3>⚔️ Армия</h3>
+            <div>🛡️ Воины: <span id="warriors">5</span></div>
+            <button onclick="trainWarrior()">🎯 Нанять воина (100 золота)</button>
+        </div>
+
+        <!-- Битва -->
+        <div class="battle">
+            <h3>🎯 Атака</h3>
+            <button onclick="attack()">⚔️ Атаковать врага!</button>
+            <div id="battle-result"></div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
